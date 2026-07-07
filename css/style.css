@@ -1,0 +1,318 @@
+:root {
+    --ink: #14211F;
+    --paper: #F7F5EF;
+    --gold: #C9A227;
+    --teal: #2F6F62;
+    --slate: #3A3F3E
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--slate);
+    background: var(--paper)
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Fraunces', serif;
+    color: var(--ink)
+}
+
+em {
+    color: var(--teal)
+}
+
+.mono {
+    font-family: 'IBM Plex Mono', monospace;
+    text-transform: uppercase;
+    font-size: .8rem;
+    letter-spacing: .05em
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-weight: 500
+}
+
+.btn-arlo,
+.btn-arlo-outline,
+.btn-arlo-light {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .8rem;
+    text-transform: uppercase;
+    border-radius: 3px;
+    padding: .75rem 1.6rem
+}
+
+.btn-arlo {
+    background: var(--ink);
+    color: var(--paper);
+    border: 1px solid var(--ink)
+}
+
+.btn-arlo:hover {
+    background: transparent;
+    color: var(--ink)
+}
+
+.btn-arlo-outline {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--ink)
+}
+
+.btn-arlo-outline:hover {
+    background: var(--ink);
+    color: var(--paper)
+}
+
+.btn-arlo-light {
+    background: var(--gold);
+    color: var(--ink);
+    border: 1px solid var(--gold)
+}
+
+.navbar-arlo {
+    background: rgba(247, 245, 239, .95);
+    padding: 1rem 0;
+    transition: .3s
+}
+
+.navbar-arlo.scrolled {
+    box-shadow: 0 1px 6px rgba(0, 0, 0, .1);
+    padding: .6rem 0
+}
+
+.navbar-brand-arlo {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: var(--ink) !important
+}
+
+.navbar-brand-arlo span {
+    color: var(--gold)
+}
+
+.nav-link-arlo {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .8rem;
+    text-transform: uppercase;
+    color: var(--slate) !important;
+    margin: 0 .8rem
+}
+
+section {
+    padding: 5rem 0
+}
+
+.bg-ink {
+    background: var(--ink);
+    color: #D9E2DE
+}
+
+.bg-ink h2,
+.bg-ink h4 {
+    color: var(--paper)
+}
+
+.hero {
+    padding: 9rem 0 5rem
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    line-height: 1.15
+}
+
+.hero-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap
+}
+
+.hero-stats .num {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.6rem;
+    color: var(--ink)
+}
+
+.framed-img {
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, .1)
+}
+
+.framed-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.stat-row {
+    border-top: 1px solid rgba(0, 0, 0, .15);
+    padding-top: 1rem;
+    margin-top: 2rem
+}
+
+.service-card {
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 4px;
+    padding: 2rem 1.6rem;
+    height: 100%
+}
+
+.service-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ink);
+    color: var(--gold);
+    border-radius: 3px;
+    font-size: 1.2rem;
+    margin-bottom: 1.2rem
+}
+
+.service-card ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem
+}
+
+.service-card ul li {
+    font-size: .9rem;
+    padding: .2rem 0
+}
+
+.work-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px
+}
+
+.work-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover
+}
+
+.work-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, .85));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.2rem
+}
+
+.work-overlay .mono {
+    color: var(--gold)
+}
+
+.work-overlay h4 {
+    color: var(--paper);
+    margin: .2rem 0 0;
+    font-size: 1.1rem
+}
+
+.contact-info-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.4rem
+}
+
+.contact-info-item i {
+    color: var(--gold)
+}
+
+.form-control-arlo {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, .4);
+    border-radius: 0;
+    color: var(--paper);
+    padding: .7rem .2rem
+}
+
+.form-control-arlo:focus {
+    background: transparent;
+    color: var(--paper);
+    box-shadow: none;
+    border-bottom: 1px solid var(--gold)
+}
+
+.form-label-arlo {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .75rem;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .6)
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 50%;
+    color: var(--paper)
+}
+
+.social-icon:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--ink)
+}
+
+footer {
+    background: #0F1917;
+    color: rgba(255, 255, 255, .7);
+    padding: 3rem 0 1.5rem
+}
+
+footer h5 {
+    color: var(--paper);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .85rem;
+    text-transform: uppercase
+}
+
+footer ul {
+    list-style: none;
+    padding: 0
+}
+
+footer a {
+    color: rgba(255, 255, 255, .7);
+    text-decoration: none
+}
+
+footer a:hover {
+    color: var(--gold)
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    margin-top: 2rem;
+    padding-top: 1.2rem;
+    font-size: .85rem
+}
+
+@media(max-width:767.98px) {
+    section {
+        padding: 3rem 0
+    }
+
+    .hero h1 {
+        font-size: 2.1rem
+    }
+}
